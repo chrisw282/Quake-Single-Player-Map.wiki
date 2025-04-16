@@ -2,7 +2,7 @@
 
 The first image is of the small prison that you will start the level in.
 
-![Image](https://github.com/user-attachments/assets/0c7b11e1-d2a3-4a79-bc9a-852655c5dd8b)
+![Image](https://github.com/user-attachments/assets/f8cafcf4-dd5d-49e2-a366-80246ac61568)
 
 1. You start inside your cell and the door that was blocking you from leaving is mysteriously open. You get up and leave the cell.
 2. When you walk out, you'll immediately see that one of your guns is locked away in a separate room.
@@ -15,7 +15,7 @@ The first image is of the small prison that you will start the level in.
 
 The next image is of the first main room of the map.
 
-![Image](https://github.com/user-attachments/assets/a9f04c1e-61b5-4a36-94b3-19a7ee35366c)
+![Image](https://github.com/user-attachments/assets/9b23b8e7-abb1-4208-a9fb-befca15caa79)
 
 1. As soon as you walk in, a trigger will be activated that will alarm the enemies of your presence. A rottweiler will approach you on the same floor you're on, and two grunts will catch up to you, with one being on a higher floor and another being on a lower floor.
 2. You take cover behind the boxes and land shots on all the enemies until they're all killed.
