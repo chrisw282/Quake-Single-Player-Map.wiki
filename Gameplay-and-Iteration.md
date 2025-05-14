@@ -8,6 +8,9 @@ A lot has changed from the blockout and I'm very happy that I have a map that ca
 
 *Updated button location and texture that lets you know that it needs to be shot to activate*
 
+![image](https://github.com/user-attachments/assets/a5fd27c7-f5bc-4781-bd20-892f97503553)
 ![Quake_Ironwail 0 8 0 5_14_2025 1_29_40 PM](https://github.com/user-attachments/assets/5f345ff5-f35d-438a-bc28-53100f6e64d6)
 
-*Updated room with an upper level and updated button placement*
+
+
+*Before and After of an updated room with an upper level and updated button placement*
